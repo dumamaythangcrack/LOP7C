@@ -138,15 +138,14 @@ export function LandingPage() {
                   Nhận nhận xét từ AI
                 </li>
               </ul>
-              <Button 
-                onClick={goToStudent}
-                variant="outline"
-                className="w-full border-purple-500 text-purple-600 hover:bg-purple-50 dark:hover:bg-purple-900/20"
-                size="lg"
-              >
-                <GraduationCap className="mr-2 h-4 w-4" />
-                Vào trang học sinh
-              </Button>
+<Button 
+  onClick={goToStudent}
+  className="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white hover:opacity-90"
+  size="lg"
+>
+  <GraduationCap className="mr-2 h-4 w-4" />
+  Vào trang học sinh
+</Button>
             </CardContent>
           </Card>
         </div>
