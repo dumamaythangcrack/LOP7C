@@ -124,7 +124,7 @@ export function AdminLoginPage() {
             </form>
 
             <div className="text-center text-sm text-gray-500 dark:text-gray-400 pt-4 border-t border-gray-100 dark:border-gray-700">
-              <p>Mật khẩu mặc định: <code className="bg-gray-100 dark:bg-gray-700 px-2 py-1 rounded">admin123</code></p>
+              <p>Mật khẩu mặc định: <code className="bg-gray-100 dark:bg-gray-700 px-2 py-1 rounded">********</code></p>
               <p className="mt-1 text-xs">
                 Bạn có thể đổi mật khẩu trong biến môi trường
               </p>
