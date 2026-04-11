@@ -32,8 +32,9 @@ export function AdminLoginPage() {
     await new Promise(resolve => setTimeout(resolve, 500));
 
     if (password === ADMIN_PASSWORD) {
-      setIsAdminLoggedIn(true);
-    } else {
+  setIsAdminLoggedIn(true);
+  setMode('admin'); // 🔥 THÊM DÒNG NÀY
+} else {
       setError('Mật khẩu không đúng. Vui lòng thử lại!');
     }
 
