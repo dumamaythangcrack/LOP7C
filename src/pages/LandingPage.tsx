@@ -107,7 +107,7 @@ export function LandingPage() {
 
           {/* Student Card */}
           <Card className="group hover:shadow-2xl transition-all duration-300 border-2 border-transparent hover:border-purple-500/20 cursor-pointer overflow-hidden">
-            <div className="absolute inset-0 bg-gradient-to-br from-purple-500/5 to-pink-500/5 opacity-0 group-hover:opacity-100 transition-opacity" />
+            <div className="absolute inset-0 bg-gradient-to-br from-purple-500/5 to-pink-500/5 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none" />
             <CardHeader className="relative">
               <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
                 <GraduationCap className="h-8 w-8 text-white" />
