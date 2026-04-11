@@ -55,10 +55,10 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     setCurrentAdminView('dashboard');
   }, []);
 
-  const goToStudent = useCallback(() => {
-    setMode('student');
-    setCurrentStudentView('my-violations');
-  }, []);
+ const goToLanding = useCallback(() => {
+  setIsAdminLoggedIn(false); // 🔥 THÊM DÒNG NÀY
+  setMode('landing');
+}, []);
 
   const logoutAdmin = useCallback(() => {
     setIsAdminLoggedIn(false);
